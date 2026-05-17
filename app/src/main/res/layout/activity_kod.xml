@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".KodActivity">
+
+    <TextView
+        android:id="@+id/tvoy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="CUMHURBAŞKANI ADAYLARI"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvacıklama"
+        android:layout_width="430dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="91dp"
+        android:layout_marginBottom="234dp"
+        android:text="Adayları seçtiğinizde ikinci hak tanınmayacak.Adayları seçmeden çıkış yapılırsa işleme tekrar girmeniz gerecektir.Devam etmeye çalışmayınız."
+        android:textColor="#FA0116"
+        android:textColorHint="#AA9A9A"
+        android:textSize="13sp"
+        android:textStyle="italic"
+        app:layout_constraintBottom_toTopOf="@+id/radioGroup2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/bt1onay"
+        android:layout_width="218dp"
+        android:layout_height="43dp"
+        android:layout_marginBottom="160dp"
+        android:backgroundTint="#C31C1C"
+        android:text="ONAYLAYINIZ"
+        android:textColor="#EADEDE"
+        android:textColorHighlight="#DDCBCB"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.487"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroup2"
+        app:layout_constraintVertical_bias="0.744"
+        app:rippleColor="#D54B4B" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="21dp"
+        android:layout_marginEnd="21dp"
+        android:layout_marginBottom="328dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvacıklama">
+
+        <RadioButton
+            android:id="@+id/rb1"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginEnd="16dp"
+            android:text="Aday 1" />
+
+        <RadioButton
+            android:id="@+id/rb2"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginEnd="5dp"
+            android:text="Aday 2" />
+
+        <RadioButton
+            android:id="@+id/rb3"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginEnd="16dp"
+            android:text="Aday 3" />
+
+        <RadioButton
+            android:id="@+id/rb4"
+            android:layout_width="wrap_content"
+            android:layout_height="29dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="363dp"
+            android:text="Aday 4" />
+
+    </RadioGroup>
+
+    <ImageView
+        android:id="@+id/i10"
+        android:layout_width="83dp"
+        android:layout_height="125dp"
+        android:layout_marginEnd="17dp"
+        app:layout_constraintBottom_toTopOf="@+id/radioGroup2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/adam" />
+
+    <ImageView
+        android:id="@+id/i9"
+        android:layout_width="88dp"
+        android:layout_height="125dp"
+        android:layout_marginEnd="15dp"
+        app:layout_constraintBottom_toBottomOf="@+id/i10"
+        app:layout_constraintEnd_toStartOf="@+id/i10"
+        app:layout_constraintTop_toTopOf="@+id/i10"
+        app:srcCompat="@drawable/adam2" />
+
+    <ImageView
+        android:id="@+id/i7"
+        android:layout_width="86dp"
+        android:layout_height="145dp"
+        android:layout_marginStart="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/i8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/i8"
+        app:srcCompat="@drawable/adamm1" />
+
+    <ImageView
+        android:id="@+id/i8"
+        android:layout_width="91dp"
+        android:layout_height="124dp"
+        android:layout_marginEnd="15dp"
+        app:layout_constraintBottom_toBottomOf="@+id/i9"
+        app:layout_constraintEnd_toStartOf="@+id/i9"
+        app:layout_constraintTop_toTopOf="@+id/i9"
+        app:srcCompat="@drawable/adamm2" />
+
+    <Button
+        android:id="@+id/bt2secilen"
+        android:layout_width="218dp"
+        android:layout_height="46dp"
+        android:layout_marginBottom="108dp"
+        android:backgroundTint="#C31C1C"
+        android:text="Kazanan Aday"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bt1onay" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
